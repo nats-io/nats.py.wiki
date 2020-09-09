@@ -16,6 +16,6 @@ password:password
 - Checkout a tagged release then do the upload using `twine`
 
 #+BEGIN_SRC 
-python setup.py sdist
-twine upload dist/asyncio-nats-client-X.Y.Z.tar.gz
+python3.8 setup.py sdist
+python3.8 -m twine upload dist/asyncio-nats-client-X.Y.Z.tar.gz
 #+END_SRC
