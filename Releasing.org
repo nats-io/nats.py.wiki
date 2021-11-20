@@ -17,5 +17,5 @@ password:password
 
 #+BEGIN_SRC 
 python3.8 setup.py sdist
-python3.8 -m twine upload dist/asyncio-nats-client-X.Y.Z.tar.gz
+python3.8 -m twine upload dist/nats-py-X.Y.Z.tar.gz
 #+END_SRC
