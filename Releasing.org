@@ -16,6 +16,8 @@ password:password
 - Checkout a tagged release then do the upload using `twine`
 
 #+BEGIN_SRC 
-python3.8 setup.py sdist
-python3.8 -m twine upload dist/nats-py-X.Y.Z.tar.gz
+# python3.8 setup.py sdist
+python3 -m pip install build
+python3 -m build
+python3 -m twine upload dist/nats-py-X.Y.Z.tar.gz
 #+END_SRC
